@@ -3,12 +3,12 @@
 
 **I. Objetivo deste Documento**
 
-Este documento apresenta as principais características e lista os requisitos de alto-nível do sistema Notificação. Estas informações foram acordadas entre os principais patrocinadores do projeto e assume-se que serão de conhecimento de qualquer participante do mesmo.
+Este documento apresenta as principais características e lista os requisitos de alto-nível do sistema Inspetor Público. Estas informações foram acordadas entre os principais patrocinadores do projeto e assume-se que serão de conhecimento de qualquer participante do mesmo.
 
 
 **II. Características do Sistema**
 
-O sistema Notificação tem o propósito de ser uma ferramenta que seja um canal de comunicação entre empresa e cliente, barateando a forma de fornecimento de feedback da empresa com o cliente. Sua principal funcionalidade tem como o envio de notificações pela empresa para vários cliente ou um cliente filtrado. A notificação irá ser fornecida através da tecnologia de mensagens Push, na qual o cliente poderá receber a notificação em seu Smartphone praticamente em tempo real.
+O sistema Inspetor Público tem o propósito de ser uma ferramenta que seja um canal de comunicação entre os orgãos municipais e os cidadãos, barateando a forma de fornecimento de feedback da empresa com o cliente. Sua principal funcionalidade tem como o envio de notificações pela empresa para vários cliente ou um cliente filtrado. A notificação irá ser fornecida através da tecnologia de mensagens Push, na qual o cliente poderá receber a notificação em seu Smartphone praticamente em tempo real.
 
 **II.a) Interações e Integrações**
 
@@ -85,6 +85,5 @@ Conta ativa na plataforma do Google Developers Console
 **IV.c) Avaliação por Funcionalidade**
 
 <Descreva o custo, esforço necessário, os principais riscos e o responsável por cada funcionalidade prevista para o sistema. Se o sistema possui um plano de lançamento de diversas versões, descreva que funcionalidades estarão presentes em cada versão.>
-
 
 
