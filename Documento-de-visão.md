@@ -8,67 +8,79 @@ Este documento apresenta as principais características e lista os requisitos de
 
 **II. Características do Sistema**
 
-O sistema Inspetor Público tem o propósito de ser uma ferramenta que seja um canal de comunicação entre os orgãos municipais e os cidadãos, barateando a forma de fornecimento de feedback da empresa com o cliente. Sua principal funcionalidade tem como o envio de notificações pela empresa para vários cliente ou um cliente filtrado. A notificação irá ser fornecida através da tecnologia de mensagens Push, na qual o cliente poderá receber a notificação em seu Smartphone praticamente em tempo real.
+O sistema Inspetor Público tem o propósito de ser um canal de comunicação entre os orgãos municipais e os cidadãos. Fornecendo uma ferramenta para avaliação dos feitos realizados pela administração pública. O cidadão terá um aplicativo no sistema Android onde poderá verificar os feitos realizados pela administração pública e avaliar através de um nível de excelência já pré cadastrado (RUIM, REGULAR, BOM, MUITO BOM, EXCELENTE) e receber feedbacks por mensagens PUSH da administração pública. A administração pública terá um sistema na plataforma WEB que irá cadastrar os eventos, cadastrar os usuários por níveis hierárquicos. Na plataforma WEB que é de uso exclusivo da administração pública, terá a funcionalidade de ver as notas que os cidadãos deram para cada evento cadastrado.
+
 
 **II.a) Interações e Integrações**
 
-<Apresente um diagrama de blocos com os principais componentes do sistema. Destaque a forma com que estes componentes se comunicam e as relações entre eles. Apresente os componentes opcionais do sistema. Apresente as necessidades de integração do sistema com o mundo externo.>
+Sistema na plataforma WEB
+Sistema Mobile na plataforma Android
+
 
 **II.b) Funcionalidades**
 
-Website para a empresa, onde estará listado todos os clientes que estão cadastrados no sistema para o recebimento de notificações.
+- Website de uso exclusivo da administração pública.
 
-A empresa poderá filtrar os clientes.
+Cadastrar cidadãos por níveis hierárquicos.
 
-A empresa poderá enviar notificações para todos os clientes ou para um cliente específico.
+Cadastrar eventos realizados pela administração pública.
 
-App no sistema Android, no qual o cliente irá receber suas notificações.
+Verificar as notas dadas pelos cidadãos para cada evento cadastrado.
 
-No app o cliente poderá ver o histórico de suas notificações que foram recebidas.
+Enviar mensagens PUSH para o aplicativo mobile, filtrando para apenas os cidadãos que deram notas para o evento.
 
-No app o cliente poderá se cadastrar no serviço da empresa no qual deseja receber suas notificações.
+
+- App no sistema Android, de uso exclusivo do cidadão.
+
+Realizar a autenticação através do email.
+
+Ver a lista de eventos cadastrados pela administração pública.
+
+Dar notas através dos níveis de excelência já pré cadastrados(RUIM, REGULAR, BOM, MUITO BOM, EXCELENTE)
+
+Receber os feedbacks por mensagens PUSH da administração pública relacionadas aos eventos que foi dado nota.
+
+Ver os feedbacks já recebidos.
 
 
 **II.c) Restrições do Produto**
-
 
 O desenvolvimento do sistema Notificação, está sujeito a disponibilidade dos desenvolvedores, no qual apenas poderão trabalhar no projeto nos finais de semana.
 
 O tempo de resposta do envio e do recebimento da notificação, está sujeito a velocidade da internet e do cliente
 
-O app mobile Notificação está sujeito a ter a versão inicial apenas para o sistema Android
+O app mobile Inspetor Público está sujeito a ter a versão inicial apenas para o sistema Android
+
 
 **II.d) Premissas do Produto**
-
 
 Disponibilidade do servidor GCM
 
 
-
-
 **III. Usuários do Sistema**
 
-As empresas alvos do sistema de Notificação, são as que tem um grande custo financeiro para o envio de feedback e ou informações para seus usuários e funcionários. As empresas hoje, optam por utilizar mensagens GSM ou e-mail, o envio através de mensagens GSM tem um grande custo, pois cada mensagem é cobrada pela operadora de telefonia. Já o e-mail, a empresa não garante a visualização da mensagem e nem em que tempo o usuário irá visualizar este e-mail.
-O cliente que utilizar o app de Notificação em seu Smartphone, ficará sempre atualizado sobre as informações disponibilizadas pela empresa que são de seu interesse.
+As empresas alvos do sistema do Inspetor Público, são as administrações públicas que desejam ter uma plataforma para obter a opinião dos eventos que estão sendo realizados por eles. Os cidadãos que desejam dar notas para os eventos da administração pública e desejam receber feedbacks sobre o andamento dos eventos ou motivos de qualquer efeito inesperado.
 
 **III.a) Caracterização dos Usuários**
 
-Empresas que desejam enviar feedbacks e ou mensagens para seus usuários ou funcionários, garantido a entrega da notificação em tempo real.
+Administração pública que  deseja manter o cidadão informado dos motivos e sobre andamentos de eventos que a mesma está realizando ou que foi realizado.
 
-Clientes que desejam estar sempre atualizado sobre as informações disponibilizadas pela empresa.
+Cidadãos que desejam dar notas para os eventos da administração pública e que desejam ser informados dos motivos da falha ou do sucesso dos eventos da administração pública.
+
 
 **III.b) Utilização do Sistema**
 
-A sistema vai ser usado para enviar notificações, resolvendo o grande problema de comunicação entre empresa e cliente que é feito pelo serviço de SMS e email.
+A administração pública irá  inserir os cidadãos com níveis hierárquicos e suas características: nome, email, senha. Onde o email será usado para autenticação. A administração pública irá cadastrar os eventos que está realizando. Os eventos contará com um número de protocolo, nome, descrição do feito e a nota recebidas.
+O cidadão na aplicação terá que se autenticar pelo seu email e chave. Ver os eventos que poderá dar as notas, depois de dar a nota, ele estará apto a receber os feedbacks da administração pública dos eventos que foi dado nota. Terá uma tela onde poderá ver o histórico de feedbacks já recebidos.
+
 
 **III.c) Mercado Alvo**
 
 O público alvo do sistema são órgão público em geral, pois são muito os consumidores final, vai ser oferecido serviços de interesse popular. O concorrente principal é serviço de SMS das operadoras de telefonia. A forma para se ganhar dinheiro série através de propaganda, que grande empresas que tem seus emteresses volta ao órgão público. Ex construtoras, empresas de alimenta para merenda escolar.
 
 
-
-
 **IV. Características do Projeto**
+
 
 **IV.a) Recursos Necessários**
 
@@ -77,13 +89,8 @@ Desenvolvedores de JAVA para o backend.
 Desenvolvedores para o FrontEnd
 Conta ativa na plataforma do Google Developers Console
 
+
 **IV.b) Custo e Cronograma**
 
-<Descreva em linhas gerais o custo do projeto e seu cronograma. Na próxima seção, estas informações serão detalhadas para cada funcionalidade do sistema.>
-
-
-**IV.c) Avaliação por Funcionalidade**
-
-<Descreva o custo, esforço necessário, os principais riscos e o responsável por cada funcionalidade prevista para o sistema. Se o sistema possui um plano de lançamento de diversas versões, descreva que funcionalidades estarão presentes em cada versão.>
-
+Será apontando para um documento no GitHub
 
